@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { Facebook, Twitter, Instagram, Linkedin, Mail, Phone, MapPin } from "lucide-react";
+import Logo from "@/components/ui/logo";
 
 const Footer = () => {
   return (
@@ -8,9 +9,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Company Info */}
           <div>
-            <h3 className="text-xl font-bold mb-4 bg-gradient-to-r from-primary to-[hsl(var(--primary-variant))] bg-clip-text text-transparent">
-              RIA Consultants
-            </h3>
+            <Logo />
             <p className="text-muted-foreground text-sm mb-4">
               Your trusted partner for visa consultancy services worldwide. Expert guidance for Tourist, Business, and Corporate visas.
             </p>
@@ -105,7 +104,7 @@ const Footer = () => {
               <li className="flex items-center text-sm text-muted-foreground">
                 <Phone className="h-4 w-4 mr-2 flex-shrink-0 text-primary" />
                 <a href="tel:+911234567890" className="hover:text-primary transition-colors">
-                  +91 123 456 7890
+                  +91 76985 83225
                 </a>
               </li>
               <li className="flex items-center text-sm text-muted-foreground">

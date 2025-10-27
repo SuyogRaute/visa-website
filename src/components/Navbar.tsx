@@ -1,7 +1,9 @@
-import { Button } from "@/components/ui/button";
+import { Button  } from "@/components/ui/button";
+import Logo from "@/components/ui/logo";
 import { Menu, Phone, Mail } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useState } from "react";
+
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -11,11 +13,7 @@ const Navbar = () => {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <Link to="/" className="flex items-center space-x-2">
-            <div className="text-2xl font-bold bg-gradient-to-r from-primary to-[hsl(var(--primary-variant))] bg-clip-text text-transparent">
-              RIA Consultants
-            </div>
-          </Link>
+         <Logo/>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
@@ -40,6 +38,9 @@ const Navbar = () => {
                 </div>
               </div>
             </div>
+            <Link to="/about" className="text-foreground hover:text-primary transition-colors font-medium">
+              About Us
+            </Link>
             <Link to="/resources" className="text-foreground hover:text-primary transition-colors font-medium">
               Resources
             </Link>
@@ -52,7 +53,7 @@ const Navbar = () => {
           <div className="hidden md:flex items-center space-x-3">
             <a href="tel:+911234567890" className="flex items-center text-sm text-muted-foreground hover:text-primary transition-colors">
               <Phone className="h-4 w-4 mr-1" />
-              <span className="font-medium">+91 123 456 7890</span>
+              <span className="font-medium">+91 76985 83225</span>
             </a>
             <Link to="/contact">
               <Button variant="cta" size="default">
@@ -86,6 +87,9 @@ const Navbar = () => {
               <Link to="/visa/corporate" className="px-4 py-2 hover:bg-muted rounded-lg transition-colors">
                 Corporate Visa
               </Link>
+              <Link to="/about" className="px-4 py-2 hover:bg-muted rounded-lg transition-colors">
+              About Us
+            </Link>
               <Link to="/resources" className="px-4 py-2 hover:bg-muted rounded-lg transition-colors font-medium">
                 Resources
               </Link>
@@ -95,7 +99,7 @@ const Navbar = () => {
               <div className="px-4 pt-2 space-y-2">
                 <a href="tel:+911234567890" className="flex items-center text-sm text-muted-foreground">
                   <Phone className="h-4 w-4 mr-2" />
-                  +91 123 456 7890
+                  +91 76985 83225
                 </a>
                 <Button variant="cta" className="w-full">
                   Book Consultation

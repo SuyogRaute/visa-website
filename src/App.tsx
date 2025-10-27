@@ -11,6 +11,7 @@ import Contact from "./pages/Contact";
 import Resources from "./pages/Resources";
 import CountryDetail from "./pages/CountryDetail";
 import NotFound from "./pages/NotFound";
+import About from "./pages/About";
 
 const queryClient = new QueryClient();
 
@@ -26,6 +27,7 @@ const App = () => (
           <Route path="/visa/business" element={<VisaBusiness />} />
           <Route path="/visa/corporate" element={<VisaCorporate />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/about" element={<About />} />
           <Route path="/resources" element={<Resources />} />
           <Route path="/country/:country" element={<CountryDetail />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}

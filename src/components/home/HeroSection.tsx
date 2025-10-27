@@ -51,12 +51,7 @@ const HeroSection = () => {
               </Button>
             </a>
 
-            <a href="#app-download">
-              <Button variant="outline" size="lg" className="w-full sm:w-auto border-2">
-                <Smartphone className="mr-2 h-5 w-5" />
-                Download App
-              </Button>
-            </a>
+            
           </div>
 
           {/* Trust Indicators */}

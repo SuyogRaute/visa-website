@@ -41,7 +41,17 @@ const AppDownload = () => {
               ))}
             </div>
 
-            {/* App Store Buttons */}
+
+            {/* coming soon section */}
+            <div className="flex items-center justify-center min-h-[30vh] px-2">
+      <div className="text-center space-y-2">
+        <h1 className="text-4xl md:text-6xl font-bold text-white">
+          Coming Soon
+        </h1>
+      </div>
+    </div>
+
+            {/* App Store Buttons
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
               <a 
                 href="#" 
@@ -68,7 +78,7 @@ const AppDownload = () => {
                   <div className="text-lg font-semibold">Google Play</div>
                 </div>
               </a>
-            </div>
+            </div> */}
 
             {/* WhatsApp CTA */}
             <div className="flex items-center space-x-4 pt-6 border-t border-white/20">

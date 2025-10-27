@@ -1,0 +1,19 @@
+// src/components/Logo.tsx
+import { Link } from "react-router-dom";
+
+const Logo = () => {
+  return (
+    <Link to="/" className="flex  space-x-2">
+      <img
+        src="src\assets\company-logo.png"
+        alt="RIA Consultants Logo"
+        className="h-10 w-auto md:h-12 object-fill"
+      />
+      <span className="hidden md:block text-2xl font-bold bg-gradient-to-r from-primary to-[hsl(var(--primary-variant))] bg-clip-text text-transparent">
+        RIA Consultants
+      </span>
+    </Link>
+  );
+};
+
+export default Logo;

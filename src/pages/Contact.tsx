@@ -79,7 +79,7 @@ const Contact = () => {
                 <h3 className="font-bold text-lg mb-2">Call Us</h3>
                 <p className="text-muted-foreground mb-2">Mon-Sat: 9 AM - 6 PM</p>
                 <a href="tel:+911234567890" className="text-primary font-semibold hover:underline">
-                  +91 123 456 7890
+                  +91 76985 83225
                 </a>
               </Card>
 
