@@ -5,7 +5,7 @@ const Logo = () => {
   return (
     <Link to="/" className="flex  space-x-2">
       <img
-        src="src\assets\company-logo.png"
+        src="/company-logo.png"
         alt="RIA Consultants Logo"
         className="h-10 w-auto md:h-12 object-fill"
       />
