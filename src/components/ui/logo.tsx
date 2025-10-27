@@ -1,11 +1,11 @@
 // src/components/Logo.tsx
 import { Link } from "react-router-dom";
-
+import Logoimg from "@/assets/company-logo.png";
 const Logo = () => {
   return (
     <Link to="/" className="flex  space-x-2">
       <img
-        src="/company-logo.png"
+        src={Logoimg}
         alt="RIA Consultants Logo"
         className="h-10 w-auto md:h-12 object-fill"
       />
