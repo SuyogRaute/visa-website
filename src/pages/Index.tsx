@@ -8,6 +8,7 @@ import HowItWorks from "@/components/home/HowItWorks";
 import Testimonials from "@/components/home/Testimonials";
 import AppDownload from "@/components/home/AppDownload";
 import { Helmet } from "react-helmet";
+import FloatingWhatsappButton from "@/components/home/FloatingWhatsappButton";
 
 const Index = () => {
   return (
@@ -28,6 +29,7 @@ const Index = () => {
       
       <main>
         <HeroSection />
+        <FloatingWhatsappButton/>
         <AboutPreview />
         <VisaCategories />
         <CountryGrid />

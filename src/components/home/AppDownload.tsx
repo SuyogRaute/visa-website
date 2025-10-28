@@ -6,24 +6,23 @@ const AppDownload = () => {
     <section id="app-download" className="py-20 bg-gradient-to-br from-primary via-[hsl(var(--primary-variant))] to-accent relative overflow-hidden">
       {/* Decorative Elements */}
       <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC4wNSI+PHBhdGggZD0iTTM2IDM0djItaDJWMzZoLTJ6bTAtNHYyaDJ2LTJoLTJ6bTAtNHYyaDJ2LTJoLTJ6bTAtNHYyaDJ2LTJoLTJ6Ii8+PC9nPjwvZz48L3N2Zz4=')] opacity-50" />
-      
+
       <div className="container mx-auto px-4 relative z-10">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           {/* Content */}
           <div className="text-white animate-fade-in-up">
             <div className="inline-block mb-4">
               <span className="text-sm font-semibold uppercase tracking-wide bg-white/20 px-3 py-1 rounded-full">
-                Mobile App
+                Mobile App comning soon
               </span>
             </div>
-            
+
             <h2 className="text-3xl md:text-4xl font-bold mb-6 leading-tight">
               Manage Your Visa Applications On-the-Go
             </h2>
 
             <p className="text-white/90 text-lg mb-8 leading-relaxed">
-              Download our mobile app for a seamless visa application experience. Track your application status, 
-              upload documents, and get real-time updates - all from your smartphone.
+              Our mobile app offer you a seamless visa application experience. Easily track your application status, upload documents, and receive real-time updates — all from your smartphone.
             </p>
 
             {/* Features */}
@@ -42,14 +41,7 @@ const AppDownload = () => {
             </div>
 
 
-            {/* coming soon section */}
-            <div className="flex items-center justify-center min-h-[30vh] px-2">
-      <div className="text-center space-y-2">
-        <h1 className="text-4xl md:text-6xl font-bold text-white">
-          Coming Soon
-        </h1>
-      </div>
-    </div>
+
 
             {/* App Store Buttons
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
@@ -81,24 +73,20 @@ const AppDownload = () => {
             </div> */}
 
             {/* WhatsApp CTA */}
-            <div className="flex items-center space-x-4 pt-6 border-t border-white/20">
-              <MessageCircle className="h-6 w-6 text-white" />
-              <div>
-                <p className="text-sm text-white/80">Prefer WhatsApp?</p>
-                <a 
-                  href="https://wa.me/911234567890?text=Hi, I need help with visa consultation" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="text-white font-semibold hover:underline"
-                >
-                  Start chatting now →
-                </a>
-              </div>
-            </div>
+            
           </div>
 
           {/* Phone Mockup */}
           <div className="relative animate-fade-in" style={{ animationDelay: "0.2s" }}>
+            {/* coming soon section */}
+
+            <div className="space-y-4 mb-16 md:mb-8 ml-0 md:ml-18 text-center ">
+              <h1 className="text-4xl md:text-5xl font-bold text-white">
+                Coming Soon
+              </h1>
+
+            </div>
+
             <div className="relative mx-auto w-64 md:w-80">
               {/* Phone Frame */}
               <div className="relative bg-gradient-to-br from-gray-800 to-gray-900 rounded-[3rem] p-4 shadow-2xl">
@@ -113,7 +101,7 @@ const AppDownload = () => {
                         <Smartphone className="h-5 w-5 text-primary" />
                       </div>
                     </div>
-                    
+
                     <div className="space-y-3 flex-1">
                       <div className="bg-white rounded-xl p-4 shadow-md">
                         <div className="flex items-center justify-between mb-2">
@@ -124,7 +112,7 @@ const AppDownload = () => {
                           <div className="h-full bg-gradient-to-r from-primary to-accent w-full" />
                         </div>
                       </div>
-                      
+
                       <div className="bg-white rounded-xl p-4 shadow-md">
                         <div className="flex items-center justify-between mb-2">
                           <span className="text-sm font-semibold">UK Business Visa</span>
@@ -135,14 +123,14 @@ const AppDownload = () => {
                         </div>
                       </div>
                     </div>
-                    
+
                     <Button variant="hero" className="w-full">
                       <Download className="mr-2 h-4 w-4" />
                       Start New Application
                     </Button>
                   </div>
                 </div>
-                
+
                 {/* Notch */}
                 <div className="absolute top-4 left-1/2 transform -translate-x-1/2 w-32 h-6 bg-gray-900 rounded-full" />
               </div>
@@ -151,14 +139,13 @@ const AppDownload = () => {
               <div className="absolute -top-4 -right-4 bg-white rounded-full p-3 shadow-xl animate-pulse">
                 <CheckCircle2 className="h-6 w-6 text-accent" />
               </div>
-              <div className="absolute -bottom-4 -left-4 bg-white rounded-full p-3 shadow-xl animate-pulse" style={{ animationDelay: "0.5s" }}>
-                <MessageCircle className="h-6 w-6 text-primary" />
-              </div>
+              
             </div>
           </div>
         </div>
       </div>
     </section>
+    
   );
 };
 
