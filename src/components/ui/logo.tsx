@@ -10,7 +10,7 @@ const Logo = () => {
         className="h-10 w-auto md:h-12 object-fill"
       />
       <span className="hidden md:block text-2xl font-bold bg-gradient-to-r from-primary to-[hsl(var(--primary-variant))] bg-clip-text text-transparent">
-        RIA Consultants
+      
       </span>
     </Link>
   );
